@@ -3,23 +3,7 @@
 
 ### Organizing approach
 
-Use O’Sullivan & Schmitz, *Physical Rehabilitation*, 8th ed. (O&S), as the clinical spine. The articles should supply the theoretical and clinical-reasoning lens through which students interpret the textbook, not constitute a separate theory unit. Blau & Wagman (2023) supplies the foundational ecological psychology; Magill & Anderson (12th ed.) supplies complementary motor-control and motor-learning concepts. The two texts are recommended background, not additional required textbooks. Coker may remain an optional practical alternative.
-
-The through-line is:
-
-- **Movement as an emergent, goal-directed solution:** the individual, task and environment jointly constrain what becomes possible.
-- **Movement examination as inquiry:** observe the functional outcome and the movement strategy; infer plausible mechanisms; alter relevant constraints; observe the response; revise the explanation.
-- **Movement resources and adaptability:** consider force production, timing, energetics, stiffness, sensory information, cognition, motivation and available environmental support.
-- **Capability progression:** use the course's recursively developing mobility, stability, controlled mobility/dynamic stability and skill framework to organize questions about functional capability, not as a rigid universal sequence.
-- **Optimization:** judge multiple viable solutions in terms of effectiveness, efficiency, adaptability, sustainability and safety, ultimately in relation to participation.
-
-**Doctoral-level preparation:** Because the class meets once a week, assume substantial, active pre-class preparation. The O&S core reading and four selected papers establish a common intellectual foundation. Make the recommended background chapters available to students; identify one priority background selection each week and a second, contrasting or deeper option. Students who already have command of a topic need not read every optional chapter. Instead of assessing recall alone, expect students to critique explanatory assumptions, identify evidence and its limitations, generate competing hypotheses and defend the choice of an examination or intervention. Use class time for discussion and application rather than repeating textbook content.
-
-**Reading policy recommendation:** O&S is required as assigned; the four articles are required in the excerpts specified below. Revisit short passages rather than assigning whole articles repeatedly. Blau & Wagman and Magill are recommended and now have precise chapter locations in the supplied PDFs. Read the priority selection first if additional preparation is needed; the second option is an extension rather than a second requirement. Coker is an alternative resource if desired.
-
-**Pagination:** O&S ranges are the page counters of the supplied chapter PDFs, not the printed textbook page numbers. Journal and Blau & Wagman page ranges below are the published page numbers (Blau PDF page = printed page + 11). Magill ranges are continuous PDF page numbers in the supplied 566-page PDF, not page counters that restart at each chapter. Core ranges emphasize the material most relevant to Movement Systems; diagnostic tables, instrumentation details, references and appendices can serve as reference unless specifically assigned. Adjust the amount of O&S reading to your expectations for prior coursework.
-
-**Calendar assumption:** Week-of dates are Mondays in spring 2027, worked backward from your April 26 anchor. The January 25 start, March 22 spring break and other dates follow your proposed sequence rather than an independently verified academic calendar.
+*O’Sullivan & Schmitz Physical Rehabilitation*, 8th ed. (O&S), is the core clinical spine for the class. Required readings (articles) supply the theoretical and clinical-reasoning lens to interpret the textbook. Blau & Wagman (2023) supplies recommended background foundational ecological psychology; Magill & Anderson (12th ed.) supplies recommended motor-control and motor-learning concepts. The two texts are recommended background. Coker remains an optional practical alternative.
 
 ## Weekly reading overview
 
