@@ -1,36 +1,27 @@
 # Movement Systems — Spring 2027
-## Recommended weekly laboratory experiences
+## Laboratory experiences
 
-**Audience:** Doctor of Physical Therapy students; two sections (Tuesday and Thursday), 12–15 students per section. Classroom 11:00–12:30; laboratory 1:00–3:45 p.m. (4:00 p.m. absolute latest).
-
-The lab is the place for students to move from reading and discussion to investigating an actual movement problem. Each regular lab contains a **concept exploration** and a **clinical application** that answer related questions. By the end, students should be able to use their observations to generate plausible explanations, test those explanations by manipulating constraints, and justify their next clinical action.
-
-The proposed week-of dates follow the existing reading plan, anchored to April 26. The details of lab space, available IMU software, pendulum inventory, ski jump assignment, and ExRx teaching content were not provided; suggestions below use adaptable equipment and avoid assuming particular devices or protocols.
-
-## 1. Laboratory structure
+## Laboratory structure
 
 ### Grouping and timing
 
-Divide each section into four groups (A–D), with three to four students in each. For a 15-person section, use 4/4/4/3; for 12, use 3/3/3/3.
+Divide each section into four groups (A–D), with three to four students in each.
 
 | Time | Activity |
 |---|---|
-| 1:00–1:10 | Frame the lab question; safety/equipment check; assign roles |
+| 1:00–1:10 | Frame the lab question |
 | 1:10–1:55 | Rotation 1 (45 minutes) |
 | 1:55–2:00 | Transition/reset |
 | 2:00–2:45 | Rotation 2 (45 minutes) |
 | 2:45–3:25 | Return to the whole group: report observations, compare findings and challenge explanations |
 | 3:25–3:45 | Repeat a critical trial as a group, or complete a short synthesis/clinical reasoning record |
-| 3:45–4:00 | Optional contingency for equipment problems; not additional planned content |
 
 | Rotation | Concept exploration | Clinical practice |
 |---|---|---|
 | 1 | Groups A and B | Groups C and D |
 | 2 | Groups C and D | Groups A and B |
 
-Each station accommodates two groups at once, preferably in parallel work areas. If only one IMU or iPad is available at a station, assign different initial tasks (instrumented data collection vs. noninstrumented observation) and swap midway. Rotating roles—performer, examiner, recorder and critical observer—ensures that every student practices. Groups of three can combine the last two roles.
-
-The 45-minute station can be broken down into 5 minutes to predict, 10 minutes for the baseline, 20 minutes for two or three controlled manipulations, and 10 minutes to measure, interpret and reset.
+Each station accommodates two groups at once, preferably in parallel work areas. 
 
 ### Common investigation record (one page per group)
 
@@ -44,7 +35,7 @@ The 45-minute station can be broken down into 5 minutes to predict, 10 minutes f
 
 Use handwritten prediction sheets, manual recording and sketches; use Dartfish and IMUs only where the measurement adds information that observation cannot supply. The analog format need not preclude instruments in lab. A device is an extension of the examination, not its organizing principle.
 
-## 2. Semester overview
+## Semester overview
 
 | Week of | Classroom focus | Concept exploration | Clinical practice |
 |---|---|---|---|
@@ -52,33 +43,32 @@ Use handwritten prediction sheets, manual recording and sketches; use Dartfish a
 | Feb 1 | Ch. 5 I | Person–task–environment interactions and movement resources | Functional motor examination and hypothesis testing |
 | Feb 8 | Ch. 5 II | Performance, learning, retention and transfer | Motor skill examination, measurement and problem-solving |
 | Feb 15 | Ch. 6 | Sensory information, stability and adaptability | Coordination, balance and outcome measures |
-| Feb 22 | Ch. 7 I | Gait dynamics, preferred cadence and coordination | Structured observational gait analysis using Dartfish |
+| Feb 22 | Ch. 7 I | Gait dynamics, preferred cadence and coordination | Structured observational gait analysis |
 | Mar 1 | Ch. 7 II | Instrumented movement analysis with IMUs | Quantitative gait assessment and interpretation |
 | Mar 8 | Midterm | — | ExRx lab only |
 | Mar 15 | Ch. 8 | Affordance–effectivity fit and action-scaled environments | Function examination, outcome selection and interpretation |
 | Mar 22 | Spring break | — | No lab |
 | Mar 29 | Ch. 10 I | Explore practice design, error, feedback and learning | Build a constraint-led skill acquisition intervention |
 | Apr 5 | Ch. 10 II | Movement resources, trade-offs and targeted intervention | Design, test, revise and progress a functional program |
-| Apr 12 | Conference | TA-led exercise capacity and movement response | Integrated ExRx / Movement Systems program design |
-| Apr 19 | Ski jump contest | Ski jump assignment | Contest analysis and transfer discussion |
+| Apr 12 | No Class | TA-led exercise capacity and movement response | Integrated ExRx / Movement Systems program design |
+| Apr 19 | Ski Jump Final Prep | Ski jump assignment | Contest analysis and transfer discussion |
 | Apr 26 | Ch. 11 I | Locomotor task specificity and training dosage | Task-specific locomotor intervention |
 | May 3 | Ch. 11 II | Adaptability across locomotor contexts | Integrated locomotor case: examination, intervention and reexamination |
 
-## 3. Weekly laboratory designs
+## Weekly laboratory designs
 
 ### Week 1 — Jan 25: Movement as a complex adaptive system
 
 **Lab question:** How does organized behavior emerge from the interaction of components, and how can we investigate movement without assuming a single centralized explanation?
 
-**Station A — Pendulum exploration (your existing plan)**
+**Rotation 1 — Pendulum exploration**
 
 - Use both parallel pendulum setups, each with a 1-, 2- and 3-DOF stiff-arm pendulum. Start with a repeatable release of the simple pendulum. Predict and compare motion as joints/axes are added. Compare angle, timing, repeatability and sensitivity to initial conditions.
 - Modify one initial condition (release angle or configuration) while keeping other settings consistent. Have students sketch trajectories or motion patterns and compare repeated releases.
 - Compare ordinary and inverted pendulum behavior. With your linear and rotational inverted-pendulum equipment, investigate the distinction between a stable hanging configuration and an unstable upright one, and the role of the apparatus' control input in maintaining the upright state.
 - If available and appropriate for the hardware, attach an IMU to one link to record angular velocity. Observe whether adding degrees of freedom changes the observed motion; do not require reconstruction of a full linkage from one sensor.
-- Links supplied for the inverted pendulum apparatus: [device 1](https://www.amazon.com/Controller-Automatic-Precision-Construction-Displacement/dp/B09Y917YQS/147-2271424-9757327) and [device 2](https://www.amazon.com/Controller-Automatic-Precision-Construction-Displacement/dp/B07S7D164S/147-2271424-9757327).
 
-**Station B — Qualitative functional movement analysis (your existing plan)**
+**Rotation 2 — Qualitative functional movement analysis**
 
 - Give each group an instructor-selected functional task. Good candidates include sit-to-stand, reaching and placing an object, stepping onto a low step, picking up an object, or transferring between stable surfaces.
 - Observe repeated performances; describe the goal, starting conditions, phases, movement strategy, coordination, timing and variability.
@@ -96,7 +86,7 @@ Use handwritten prediction sheets, manual recording and sketches; use Dartfish a
 
 **Lab question:** How can the same observable movement arise from different combinations of resources and constraints?
 
-**Station A — Resource and constraint experiments**
+**Rotation 1 — Resource and constraint experiments**
 
 Run an experiment on **sit-to-stand**:
 1. Establish a baseline from a stable chair; observe completion, movement time, foot placement and trunk strategy.
@@ -106,7 +96,7 @@ Run an experiment on **sit-to-stand**:
 
 A second, short experiment can use reaching to different target locations while changing object size or placement. Identify a resource that might be critical in one condition but not another.
 
-**Station B — Functional motor examination and abduction**
+**Rotation 2 — Functional motor examination and abduction**
 
 - Start with a peer performing a functional task; identify two hypotheses about what influences the strategy.
 - Select and practice targeted examinations already taught: appropriate active/passive ROM, functional force production or manual muscle assessment, relevant sensory screening and selective motor control.
@@ -123,7 +113,7 @@ A second, short experiment can use reaching to different target locations while 
 
 **Lab question:** Can we tell whether an improvement in performance is a persistent change in capability?
 
-**Station A — Mini motor-learning investigation**
+**Rotation 1 — Mini motor-learning investigation**
 
 - Select an unfamiliar low-risk target task such as a tabletop sliding-object accuracy task or a seated nondominant-hand beanbag placement task.
 - Establish a short no-feedback baseline; administer the same number of acquisition trials with a standardized instruction. Record time, accuracy and trial-to-trial variation.
@@ -131,7 +121,7 @@ A second, short experiment can use reaching to different target locations while 
 - Record individual trials rather than simply recording the best outcome; graph errors and time by hand. Compare acquisition with the brief retention and transfer probes.
 - If practical, repeat the no-feedback probe at the start of the next class. The short same-day probe is not evidence of long-term learning.
 
-**Station B — Clinical motor skill examination**
+**Rotation 2 — Clinical motor skill examination**
 
 - Choose one functional movement sequence (e.g., object retrieval and placement, shoe fastening or a simple seated transfer setup).
 - Practice analyzing preparation, initiation, sequence organization, execution and termination; identify individual, environmental or attentional constraints.
@@ -149,14 +139,14 @@ A second, short experiment can use reaching to different target locations while 
 
 **Lab question:** How do stability and variability change in response to task and sensory demands?
 
-**Station A — Coordination dynamics and sensory contributions**
+**Rotation 1 — Coordination dynamics and sensory contributions**
 
 - Begin with seated bimanual rhythmic movement: compare in-phase and alternating/antiphase finger or hand motions at gradually increasing comfortable rates. Observe phase stability, variability and any spontaneous transitions. A metronome is optional.
 - Compare target-directed reach/placement under normal visual information and a safe change in target salience or target position. Observe the speed–accuracy trade-off.
 - Examine postural sway on a firm surface during comfortable standing; vary stance width or visual fixation one at a time. IMUs can record trunk angular motion if the setup is available. Students compare variability and success rather than labeling all sway as pathological.
 - If the instructor has suitable support and trained spotters, add a standardized sensory condition (e.g., eyes closed on firm ground). Do not combine vision occlusion, unstable surfaces and complex movement at once in peer exploration.
 
-**Station B — Clinical coordination and balance examination**
+**Rotation 2 — Clinical coordination and balance examination**
 
 - Practice selected coordination tests from Ch. 6, such as finger-to-nose, rapid alternating movements and heel-to-shin. Discuss motor and sensory factors affecting performance and the difference between impairment testing and functional coordination.
 - Practice components of appropriate postural control assessments: static, anticipatory, reactive (through discussion or pre-trained safe method), sensory orientation and dynamic mobility.
@@ -173,14 +163,14 @@ A second, short experiment can use reaching to different target locations while 
 
 **Lab question:** Why does gait organization change when locomotor constraints change?
 
-**Station A — Gait dynamics and resource utilization**
+**Rotation 1 — Gait dynamics and resource utilization**
 
 - Walk on a defined, unobstructed path at comfortable, deliberately slower and moderately faster self-selected speeds. Record time, step count, cadence and observable coordination of arms, pelvis and trunk.
 - At a comfortable speed, compare slightly altered cadence using a metronome (if appropriate; stay well within comfortable ranges). Discuss the trade-off between step length and frequency; actual speed must be measured, not assumed constant.
 - Observe what happens to rhythm, trunk/arm motion and effort. If suitable, instrument one trunk segment using an IMU or take short Dartfish clips.
 - Relate gait to the passive/active resources introduced by Holt: pendular motion, gravity, elastic properties, force production and timing. These observations can suggest mechanisms, but cannot directly quantify forces or energy exchange.
 
-**Station B — Observational gait analysis using Dartfish**
+**Rotation 2 — Observational gait analysis using Dartfish**
 
 - Perform unaided observation first. Identify gait-cycle events and phases, then describe key deviations/variations in sagittal and frontal planes using appropriate terminology.
 - Use standardized camera position and distance; film the same walking trial from the necessary view with consent. Replay in slow motion; analyze one joint/segment during one phase at a time.
@@ -197,7 +187,7 @@ A second, short experiment can use reaching to different target locations while 
 
 **Lab question:** What does instrumentation contribute to qualitative movement analysis, and what can it not tell us?
 
-**Station A — IMU gait measurement**
+**Rotation 1 — IMU gait measurement**
 
 - Mount a single IMU consistently on a secure segment (shank or trunk, depending on the device and software). Establish orientation, sampling and recording protocol, synchronize start/end with manual counts or video if feasible.
 - Record repeated short walking trials at comfortable speed; collect manual step counts and timed distance. Change speed safely and repeat.
@@ -205,7 +195,7 @@ A second, short experiment can use reaching to different target locations while 
 - If two synchronized IMUs are available, place them on appropriate segments and examine relative timing/coordination at different speeds. If not, focus on one sensor and observational cross-checks.
 - Discuss repeatability, measurement error, sensor movement, axis alignment and the difference between a signal-derived proxy and a measured joint angle, force or clinical diagnosis.
 
-**Station B — Clinical locomotor measurement**
+**Rotation 2 — Clinical locomotor measurement**
 
 - Administer the 10-meter Walk Test (using a standardized start/finish and timing protocol), plus one appropriate walking measure (2-minute Walk Test or 6-minute Walk Test as space/time allow). Use the selected protocol consistently; do not substitute one test's values for another.
 - Identify why short-distance speed, sustained walking ability and adaptability are different constructs. If available, practice selected functional gait assessment items as an instructional exercise with safe guarding.
@@ -226,14 +216,14 @@ No Movement Systems lab. ExRx lab as scheduled. No new activity assigned.
 
 **Lab question:** Is the patient's functional problem explained better by an isolated impairment, a lack of available affordances, or their interaction?
 
-**Station A — Affordance–effectivity experiment**
+**Rotation 1 — Affordance–effectivity experiment**
 
 - Use stable chairs of different heights or a low reaching setup. Measure a relevant individual dimension (e.g., leg length or reach) and an environmental dimension (seat height or target distance).
 - Before each trial, predict whether the task will be easy, challenging or not feasible within safety boundaries. Compare predictions with actual success, required effort and strategy.
 - Express task geometry relative to a relevant individual dimension, then compare how well this describes the task versus the absolute measurement alone. Acknowledge that strength, flexibility, confidence and other nongeometric factors also influence the fit.
 - Modify the environment to enable success at a meaningful task; distinguish changing the task from changing the person's resources.
 
-**Station B — Patient-centered functional examination**
+**Rotation 2 — Patient-centered functional examination**
 
 - Use a standardized patient vignette: an individual wants to resume a specific work, home or recreational activity. A peer can role-play the interview, not the pathology.
 - Practice eliciting meaningful goals and selecting measures at the body functions, activity and participation levels; include patient-reported function (e.g., PSFS using a case) and a performance measure that fits the goal.
@@ -254,7 +244,7 @@ No lab.
 
 **Lab question:** How can practice be designed to support discovery, functional success and learning without imposing a single solution?
 
-**Station A — Practice and feedback experiment**
+**Rotation 1 — Practice and feedback experiment**
 
 - Choose a safe novel target task. Use the same goal, similar initial difficulty and number of practice trials.
 - Within each group, compare two practice conditions. Recommended comparison: constant vs. variable target conditions, OR frequent movement-form instructions/feedback vs. outcome-focused or faded feedback. Do not change both dimensions simultaneously.
@@ -262,7 +252,7 @@ No lab.
 - After a short break, test everyone under the same no-augmented-feedback conditions. Then test a novel target. Repeat a retention probe next week if feasible.
 - Discuss optimal challenge, feedback dependence, why acquisition and retention may differ, and why a small peer exercise cannot establish superiority of one learning strategy.
 
-**Station B — Clinical skill acquisition intervention**
+**Rotation 2 — Clinical skill acquisition intervention**
 
 - Give two groups the same functional goal, such as transferring, reaching/manipulating objects or navigating a safe marker course, with different case constraints or stages of learning.
 - Each group designs a practice task, including a purposeful goal, amount of practice, appropriate variation, instruction, feedback and an achievable challenge.
@@ -280,14 +270,14 @@ No lab.
 
 **Lab question:** Should the therapist restore a resource, modify task/environment demands, or teach a different functional strategy?
 
-**Station A — Experiment with movement resource and task trade-offs**
+**Rotation 1 — Experiment with movement resource and task trade-offs**
 
 - Present a functional task with multiple viable pathways (e.g., rising from a stable chair or moving a light object from a low to higher surface).
 - Identify an outcome and potential performance limitation. Compare one task-demand change (seat height, target height or required pace) with a support/resource change (available arm support or a safe handhold).
 - Measure task success, time, repetitions where appropriate, effort and observed coordination; note costs or loss of adaptability as conditions become more demanding.
 - Decide whether the existing strategy is helpful or risky under the circumstances. Determine the boundary of successful performance without deliberately eliciting unsafe failure.
 
-**Station B — Intervention design and iteration**
+**Rotation 2 — Intervention design and iteration**
 
 Use an instructor case with a functional goal and initial examination data.
 - Develop two plausible plans: one aimed at a modifiable individual resource and one emphasizing task/environmental manipulation and practice. Combine the plans where justified.
@@ -307,7 +297,7 @@ Use an instructor case with a functional goal and initial examination data.
 
 This lab should be sufficiently structured that both TAs can deliver it without instructor improvisation. Coordinate the specific exercise prescription concepts with your ExRx course before finalizing.
 
-**Station A — Exercise demand and movement response**
+**Rotation 1 — Exercise demand and movement response**
 
 - Start with a standardized comfortable functional task such as a brief timed walk or several controlled sit-to-stands from a stable chair.
 - Record baseline completion, movement strategy, perceived exertion, and heart rate if equipment is available.
@@ -315,7 +305,7 @@ This lab should be sufficiently structured that both TAs can deliver it without 
 - After a planned recovery interval, repeat the functional task in the same context. Compare time, accuracy/quality, perceived exertion and movement variability; observe recovery and discuss possible fatigue, attention, familiarization or pacing effects.
 - No maximal or deliberately exhausting tests. An alternative observation/data-analysis role is available.
 
-**Station B — Turn exercise prescription into functional transfer**
+**Rotation 2 — Turn exercise prescription into functional transfer**
 
 - Give each group the same example patient's activity goal and a set of baseline findings (capacity plus functional performance). Provide a few candidate resources and constraints.
 - Design two linked components: an exercise prescription aimed at a hypothesized limiting resource, and a task-specific intervention that permits functional exploration and transfer.
@@ -348,7 +338,7 @@ Do not add tasks, change the scoring, or require human jumping unless already pa
 
 **Lab question:** How do we select and dose practice that improves locomotor function?
 
-**Station A — Locomotor task specificity**
+**Rotation 1 — Locomotor task specificity**
 
 - Record baseline comfortable walking speed and step count on a measured path.
 - Compare a steady walking practice bout and a walking bout with a modest, purposeful task constraint variation (e.g., marker spacing, directions or path shape) while keeping effort and walking time reasonably comparable.
@@ -356,7 +346,7 @@ Do not add tasks, change the scoring, or require human jumping unless already pa
 - Assess an immediate post-practice trial and optionally a novel walking condition. Treat it as an acute performance response, not evidence of recovery.
 - Use the Ch. 11 evidence on training intensity in case-based discussion. Peer practice is kept comfortable to moderate; no attempt to reproduce therapeutic high-intensity dosing without the requisite screening, supervision and training.
 
-**Station B — Clinical locomotor intervention**
+**Rotation 2 — Clinical locomotor intervention**
 
 - Provide a locomotor case with baseline gait speed, walking endurance, gait observations, functional goal and precautions. Students identify primary hypothesized limits and appropriate outcomes.
 - Design and demonstrate a short portion of task-specific overground practice, using safe changes in target placement, pace or stepping direction as relevant.
@@ -365,7 +355,7 @@ Do not add tasks, change the scoring, or require human jumping unless already pa
 
 **Report:** What is the relationship between repetitions, intensity, task challenge and performance? What would justify changing one of these parameters?
 
-**Equipment:** Marked walking path, tape/targets, stopwatch, optional IMUs or Dartfish; approved treadmill only if available.
+**Equipment:** Marked walking path, tape/targets, stopwatch, optional IMUs or Dartfish; treadmill.
 
 **SLOs:** 2, 3, 4, 5, 6, 7, 8.
 
@@ -373,16 +363,16 @@ Do not add tasks, change the scoring, or require human jumping unless already pa
 
 **Lab question:** Can the individual maintain successful movement under new, meaningful demands?
 
-**Station A — Locomotor adaptability mini-circuit**
+**Rotation 1 — Locomotor adaptability mini-circuit**
 
 - Create two parallel walking circuits with simple safe markers: straight path, large-radius turns, changing target/direction, and carrying a light object as appropriate.
 - First establish a standard route; then vary one condition at a time (target position, pace requirements, or a simple cognitive task only when the performer can safely maintain balance).
 - Record task completion, time, stepping accuracy, strategy changes, perceived effort and observable adaptability; distinguish useful variation from loss of functional control.
 - Have students select one modification that creates a meaningful challenge while preserving a realistic possibility of success. Compare how well an acquired solution transfers to a changed layout.
 
-**Station B — Capstone clinical case: examination → intervention → reexamination**
+**Rotation 2 — Clinical case: examination → intervention → reexamination**
 
-Assign each group a different instructor case, with examples from neurologic, orthopedic or aging populations.
+Assign each group a different case, with examples from neurologic, orthopedic or aging populations.
 - Start from a meaningful walking participation goal (e.g., navigate a community route, get to a workplace, visit a store).
 - Select two or three complementary measures (capacity, walking adaptability and/or a participation measure).
 - Observe a safe peer enactment of the task or analyze a permission-cleared case video. Generate two hypotheses and test one using an environmental or task variation.
@@ -392,58 +382,6 @@ Assign each group a different instructor case, with examples from neurologic, or
 
 **Final report:** Each group presents a three-minute defense of its proposed movement solution, one potential trade-off, a measurement of success, and the next iteration. End by connecting mobility, stability, controlled mobility/dynamic stability and skill to the patient's participation goal.
 
-**Equipment:** Floor markers, chairs, light object, stopwatch, printed case cards; optional video/IMUs.
-
 **SLOs:** 1, 2, 4, 5, 6, 7, 8.
 
-## 4. Equipment and preparation
 
-### Core reusable equipment
-
-- Two pendulum setups for week 1, plus your inverted pendulum equipment.
-- Firm chairs in safe, stable configurations; simple targets, soft/light objects, measuring tape and floor tape.
-- Clear walking path of known length; stopwatch or other consistent timing method.
-- IMUs and their existing mounting/synchronization/data-display tools; iPads with Dartfish.
-- Current standardized outcome-measure instructions and score sheets obtained through authorized course resources.
-- One-page investigation records, case cards, graph paper, and pre-class handwritten notes.
-
-### Suggested technology progression
-
-| Lab | Instrument use |
-|---|---|
-| Week 1 | Optional IMU visualization of pendulum motion; learn basic setup and signal recognition |
-| Week 2 | Dartfish to check initial qualitative hypotheses |
-| Week 4 | Optional IMU angular motion during simple, safe balance conditions |
-| Week 5 | Dartfish gait-cycle event identification, standardized views |
-| Week 6 | Primary IMU lab: consistent mounting, repeated measures, manual/video cross-check |
-| Week 10 | Optional video-based knowledge of performance or feedback experiment |
-| Weeks 11 and 14–15 | Select tools only when they answer the clinical question |
-
-**Do not introduce IMU algorithms as clinical measures unless you have established their validity for that application.** Students can learn much from raw angular velocity, acceleration and timing data without converting those data into unverified values. Dartfish 2D observations depend on camera angle, calibration, motion plane and repeatability; they are not substitutes for full 3D or kinetic analysis.
-
-### Consistency between Tuesday and Thursday
-
-Use identical task definitions, time limits, baseline instructions, case data and worksheets for the two sections. Prepare equivalent parallel equipment, reset stations before the second rotation, and standardize outcome-measure procedures. Record practical notes from Tuesday to improve logistics on Thursday, but avoid changing essential task difficulty or assessed expectations between sections; document any necessary adjustment and offer comparable conditions.
-
-### Safety and accessibility
-
-- These are educational experiences with peers, not diagnosis/treatment of actual neurologic or orthopedic disorders. No deliberate pathologic gait simulation, fatigue to exhaustion, unsafe perturbation, or unsupported vision-occluded walking is needed.
-- Provide a nonparticipating measurement/observation role or seated/low-demand alternative as appropriate; ensure students are comfortable opting out of physical participation.
-- Keep walking areas clear, use stable surfaces, have trained guarding or supervision as appropriate to the task, and follow course screening and emergency procedures. Stop an activity for pain, dizziness, instability or distress. Avoid intentionally provoking balance loss.
-- Obtain consent for recordings, follow institutional privacy and data-retention rules, and use deidentified performance records. Follow device instructions and manufacturer limits; inspect equipment before use.
-- For case-based clinical assessment and intervention, follow the protocol and contraindications taught in your DPT curriculum. Classroom patterns in healthy peers cannot establish diagnosis, treatment efficacy or long-term adaptation.
-
-## 5. How the labs develop clinical reasoning
-
-The labs are deliberately cumulative. Weeks 1–3 teach how to describe movement and form hypotheses; Weeks 4–6 add controlled challenge and clinically useful measurement; Week 8 asks whether those measurements represent meaningful function; Weeks 10–12 translate the findings into individualized interventions; Weeks 14–15 integrate this reasoning for locomotion and participation.
-
-A useful final expectation is not that students reproduce an ideal movement, but that they can explain the observed strategy, test what influences its success, judge its trade-offs and establish a plan to improve functional capability in the contexts that matter to the patient.
-
-### Reading connections
-
-- Guccione et al. (2019): initial conditions, competing hypotheses, bounded variability and dynamic optimization (Weeks 1–3, 11, 15).
-- Vaz et al. (2017): perception–action coupling, affordance–effectivity fit and meaningful tasks/outcomes (Weeks 2, 8, 10–11, 15).
-- Holt et al. (2010): dynamic resources and coordination dynamics, gait compensation, and control parameters (Weeks 1, 5–6, 12, 14).
-- Fetters (2010): exploratory variability, excessive/restricted variability and self-produced solutions (Weeks 3–4, 10, 13).
-- O’Sullivan & Schmitz, 8th ed., Chs. 5–8 and 10–11: clinical examination, measurement, learning and intervention spine.
-- Magill & Anderson, 12th ed., and Blau & Wagman, 2023: background readings as mapped in the semester reading plan.
