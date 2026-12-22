@@ -1,0 +1,19 @@
+# Movement Systems — Student Learning Outcomes
+
+Upon successful completion of this course, students will be able to:
+
+1. Explain functional human movement as an emergent, goal-directed behavior of a complex adaptive system using principles of ecological dynamics, self-organization, perception–action coupling, and interacting affordances (resources) and constraints. (7A)
+
+2. Examine and evaluate functional movement patterns, including gait, using the recursively developing emergent capabilities of mobility, stability, controlled mobility (dynamic stability), and skill. (7A, 7D1, 7D2)
+
+3. Differentiate movement characteristics associated with development, aging, injury, pathology, learning, and adaptation, recognizing the significance of movement variability across the lifespan. (7A, 7D1, 7D2)
+
+4. Analyze the biomechanical, physiological, neuromuscular, perceptual, and behavioral factors that contribute to the organization, attainment, sustainability, and maintenance of functional movement. (7A, 7D2)
+
+5. Select and apply qualitative and quantitative movement analysis methods and interpret kinematic, kinetic, physiological, and functional performance data. (7A, 7D1, 7D2)
+
+6. Develop, evaluate, and revise plausible explanations of movement performance through systematic observation, measurement, manipulation of constraints and resources, and patient-specific clinical inquiry. (7A, 7C1, 7D1, 7D2, 7D4)
+
+7. Apply principles of motor control, motor learning, neuroplasticity, and ecological dynamics to facilitate the development, and adaptation of functional movement capabilities. (7A, 7D10, 7D12)
+
+8. Design, implement, evaluate, and modify individualized movement programs that optimize functional capability, efficiency, adaptability, safety, health, and participation in daily life, work, sport, and recreation across the lifespan. (7A, 7D6, 7D10, 7D11, 7D12, 7D21)

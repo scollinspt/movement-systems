@@ -1,0 +1,495 @@
+PTH 6131 — Exercise Prescription & Nutrition
+
+SEMESTER OVERVIEW
+
+Exercise Prescription & Nutrition is organized into seven modules across 15 weeks. The course applies physiological principles to the examination, development, and maintenance of physiological and functional capabilities. The concepts of attain, sustain, and maintain provide an organizing framework across physiological systems, organizational levels, workloads, and timescales.
+
+Two new areas of physiological study are introduced: digestion, absorption, and metabolism (DAM), and biological adaptation. The study of adaptation builds on Mueller and Maluf's Physical Stress Theory and incorporates the physiological perturbations, cellular sensing, signal transduction, and remodeling processes through which repeated activity and exercise influence physiological capabilities.
+
+Exercise prescription is approached as the strategic manipulation of demands to facilitate desired adaptations. Nutrition, recovery, health status, environmental conditions, and behavior influence both the availability of physiological resources and the capacity for adaptation.
+
+The course is intentionally coordinated with Movement Systems, with selected laboratory experiences providing opportunities to examine the reciprocal relationships between physiological capacity, movement organization, functional demands, and adaptation.
+
+
+MODULE 1. FOUNDATIONS OF EXERCISE PRESCRIPTION AND NUTRITION
+
+Weeks 1–3
+
+Primary question: What physiological capabilities and resources are required to meet the demands of movement, exercise, health, and daily life?
+
+Week 1 — Introduction to Exercise Prescription & Nutrition
+
+- Physical activity, exercise, physical fitness, health, and performance.
+- Physiological capacity, demand, reserve, and adaptability.
+- Attain–Sustain–Maintain across organizational levels and timescales.
+- Relationships between physiological capabilities and movement requirements.
+- Exercise as a stimulus for adaptation.
+- Introduction to Physical Stress Theory and signal transduction.
+- Exercise screening, risk assessment, precautions, contraindications, and safety.
+- Introduction to exercise prescription and FITT-VP.
+
+Week 2 — Physiological responses to functional activity and exercise
+
+- Walking as an integrated physiological challenge.
+- Acute physiological responses to changing workloads.
+- Muscle energetics and ATP regeneration.
+- Absolute and relative exercise intensity.
+- Relationships among mechanical work, power, metabolic demand, and physiological response.
+- Oxygen consumption, heart rate, blood pressure, and perceived exertion.
+- Mechanical and metabolic efficiency.
+- Introduction to exercise tolerance and physiological reserve.
+
+Week 3 — Digestion, absorption, and metabolism (DAM)
+
+- Physiological organization and regulation of gastrointestinal function.
+- Digestion and absorption of carbohydrates, lipids, and proteins.
+- Water, electrolyte, and micronutrient absorption.
+- Portal circulation, lymphatic transport, and hepatic processing.
+- Nutrient transport, storage, utilization, and mobilization.
+- Metabolic regulation during feeding, fasting, exercise, and recovery.
+- Nutrient and energy availability.
+- Relationships between nutritional intake and cellular function.
+
+Movement Systems integration:
+
+The introductory gait experience provides a common functional exemplar for both courses. A discrete 30-minute Exercise Prescription & Nutrition block is incorporated into the Week 2 Movement Systems laboratory to examine physiological responses to walking.
+
+Module outcome:
+
+Students can explain the relationships among functional demands, physiological capabilities, acute exercise responses, and nutritional resource availability.
+
+
+MODULE 2. MUSCULAR PERFORMANCE AND PHYSICAL CAPABILITIES
+
+Weeks 4–5
+
+Primary question: What muscular and mechanical capabilities are required to generate, regulate, and sustain movement, and how can these capabilities be developed?
+
+Week 4 — Muscular strength, mobility, and flexibility
+
+- Physiological and mechanical determinants of muscle force production.
+- Length–tension and force–velocity relationships.
+- Muscle architecture and mechanical advantage.
+- Neuromuscular recruitment and activation.
+- Strength as a task-dependent capability.
+- Mobility versus flexibility.
+- Active and passive movement capabilities.
+- Muscle and connective tissue extensibility.
+- Examination of muscular strength and flexibility.
+- Principles of resistance exercise and mobility prescription.
+
+Week 5 — Muscular power, endurance, and fatigue
+
+- Relationships among force, velocity, work, and power.
+- Rate of force development.
+- Muscular endurance and repeated force production.
+- Central and peripheral contributions to fatigue.
+- Effects of fatigue on physiological capacity and movement organization.
+- Attaining and sustaining muscular performance.
+- Resistance exercise intensity, repetitions, sets, rest intervals, and exercise selection.
+- Specificity of exercise stimuli.
+- Introduction to resistance exercise progression.
+
+Movement Systems integration:
+
+The Week 4 laboratory on mobility, stability, and controlled mobility incorporates a discrete 120-minute Exercise Prescription & Nutrition experience examining muscular strength, flexibility, and introductory resistance exercise prescription.
+
+The Week 5 Movement Systems laboratory remains dedicated to dynamic stability, coordination, and skill.
+
+Module outcome:
+
+Students can examine muscular performance and mobility capabilities and justify exercise stimuli appropriate for their development and maintenance.
+
+
+MODULE 3. ENERGETICS AND PHYSIOLOGICAL RESOURCES
+
+Weeks 6–7
+
+Primary question: How are the energetic and physiological resources necessary for movement and exercise made available and sustained?
+
+Week 6 — Energetics, exercise intensity, and metabolic demand
+
+- Integration of phosphagen, glycolytic, and oxidative ATP regeneration.
+- Relationships among exercise intensity, duration, and substrate utilization.
+- Oxygen consumption and energy expenditure.
+- Resting and exercise metabolism.
+- Metabolic equivalents.
+- Mechanical and metabolic efficiency.
+- Carbohydrate and lipid availability during exercise.
+- Lactate production, utilization, and transport.
+- Physiological transitions across exercise intensity domains.
+- Relationships between metabolic demand and fatigue.
+
+Week 7 — Cardiorespiratory capacity and exercise tolerance
+
+- Integrated cardiovascular and pulmonary responses to exercise.
+- Oxygen transport and utilization.
+- Cardiac output, regional blood flow, and oxygen extraction.
+- Ventilation and gas exchange.
+- Maximal and submaximal aerobic capacity.
+- Physiological reserve and exercise tolerance.
+- Heart rate, workload, perceived exertion, and symptom-based exercise monitoring.
+- Hydration, thermoregulation, and environmental influences.
+- Continuous and interval exercise.
+- Principles of cardiorespiratory exercise prescription.
+
+Movement Systems integration:
+
+The Week 7 laboratory on physiological and neuromuscular resources incorporates a discrete 150-minute Exercise Prescription & Nutrition block examining cardiorespiratory responses to graded and sustained workloads.
+
+Students use the physiological measurements to examine relationships among workload, fatigue, available resources, and movement performance.
+
+The Week 6 Movement Systems laboratory remains dedicated to biomechanical and dynamic resources.
+
+Module outcome:
+
+Students can analyze the energetic and cardiorespiratory demands of exercise, interpret physiological responses, and establish appropriate exercise intensity and duration.
+
+
+MODULE 4. BIOLOGICAL ADAPTATION AND ADAPTABILITY
+
+Weeks 8–9
+
+Primary question: How do exercise and other physiological demands change biological structure, function, capacity, and adaptability?
+
+Week 8 — Physical Stress Theory and signal transduction
+
+- Mueller and Maluf's Physical Stress Theory.
+- Fundamental principles of tissue responses to physical stress.
+- Maintenance, increased capacity, decreased capacity, injury, and tissue death.
+- Relative stress, exposure history, and adaptation thresholds.
+- Distinction between acute physiological regulation and biological adaptation.
+- Mechanical, metabolic, electrical, chemical, and thermal stimuli.
+- Cellular sensing and signal transduction.
+- Interacting signaling pathways and regulation of cellular processes.
+- Gene expression, protein synthesis, protein degradation, and cellular turnover.
+- Mechanotransduction and tissue remodeling.
+- Relationships between exercise dosage and adaptive stimuli.
+
+Week 9 — Adaptation, recovery, and training progression
+
+- Muscular, cardiovascular, metabolic, neural, bone, and connective tissue adaptations.
+- Specificity and variability of adaptive responses.
+- Interactions between different exercise stimuli.
+- Temporal relationships between exercise, fatigue, recovery, and adaptation.
+- Energy availability and nutritional support of adaptation.
+- Protein turnover and tissue remodeling.
+- Sleep, recovery, and cumulative workload.
+- Training, detraining, and retraining.
+- Adaptation and adaptability across the lifespan.
+- Effects of pathology, medications, nutritional limitations, and inactivity.
+- Maladaptation, excessive loading, and insufficient recovery.
+- Principles of overload, progression, and periodization.
+
+Movement Systems integration:
+
+No dedicated Exercise Prescription & Nutrition laboratory blocks.
+
+The Movement Systems laboratories on functional variability, coordination dynamics, development, aging, and pathology remain intact. Students make conceptual connections through classroom discussion and self-study.
+
+Module outcome:
+
+Students can explain the mechanisms through which exercise stimulates adaptation and use these mechanisms to justify exercise dosage, progression, nutritional support, and recovery.
+
+
+MODULE 5. EXAMINATION AND PHYSIOLOGICAL INFERENCE
+
+Weeks 10–11
+
+Primary question: How can physiological capabilities, limitations, and adaptive responses be examined and explained?
+
+Week 10 — Exercise testing and physiological measurement
+
+- Selection of appropriate exercise tests and outcome measures.
+- Measurement principles, validity, reliability, and measurement error.
+- Maximal and submaximal exercise testing.
+- Graded exercise testing protocols.
+- Direct and indirect assessment of aerobic capacity.
+- Interpretation of heart rate, blood pressure, oxygen consumption, workload, perceived exertion, and symptoms.
+- Exercise test precautions, contraindications, and termination criteria.
+- Measurement of muscular performance.
+- Assessment of functional exercise capacity.
+- Body composition measurement methods and their limitations.
+
+Week 11 — Physiological evaluation and clinical inference
+
+- Interpretation of exercise testing and body composition data.
+- Distinction between observed performance and its underlying causes.
+- Physiological capacity, reserve, and limiting factors.
+- Differentiating physiological, biomechanical, behavioral, and environmental constraints.
+- Deductive, inductive, and abductive inference.
+- Causal reasoning and competing mechanistic explanations.
+- Application of population-level evidence to individual circumstances.
+- Individual variability in exercise responses.
+- Hypothesis generation, testing, and revision.
+- Selection of appropriate interventions and outcome measures.
+
+Movement Systems integration:
+
+The Week 11 Movement Systems laboratory on clinical movement diagnosis and hypothesis testing incorporates a discrete 150-minute Exercise Prescription & Nutrition block.
+
+Students administer and interpret selected physiological and functional exercise tests, develop competing explanations for performance limitations, and use their findings to establish individualized exercise prescription parameters.
+
+The Week 10 Movement Systems laboratory remains dedicated to observational and instrumented movement analysis.
+
+Module outcome:
+
+Students can select and interpret appropriate physiological measurements, develop defensible explanations of exercise performance, and use examination findings to guide individualized prescriptions.
+
+
+MODULE 6. EXERCISE AND NUTRITION PRESCRIPTION
+
+Weeks 12–13
+
+Primary question: How can exercise stimuli, nutritional resources, and recovery conditions be manipulated to facilitate desired adaptations?
+
+Week 12 — Individualized exercise prescription
+
+- Exercise prescription as the deliberate manipulation of adaptive stimuli.
+- Establishing functional, fitness, performance, and health objectives.
+- Application of Attain–Sustain–Maintain to exercise prescription.
+- Frequency, intensity, time, type, volume, and progression.
+- Cardiorespiratory exercise prescription.
+- Resistance exercise prescription.
+- Exercise prescription for muscular endurance, power, flexibility, and mobility.
+- Exercise selection and sequencing.
+- Continuous, interval, circuit, and concurrent training.
+- Recovery between exercises and training sessions.
+- Monitoring physiological responses and changes in capability.
+- Progression and modification of exercise programs.
+
+Week 13 — Applied nutrition and integrated program design
+
+- Nutritional requirements across activity levels and training demands.
+- Energy intake, expenditure, and availability.
+- Macronutrient and micronutrient requirements.
+- Nutrition and hydration before, during, and after exercise.
+- Nutritional support of recovery and adaptation.
+- Dietary patterns and their relationships to health and performance.
+- Evaluation of nutritional supplements and nutrition-related claims.
+- Integration of exercise and nutrition recommendations.
+- Individual preferences, available resources, and environmental constraints.
+- Physical therapist scope of practice and referral to registered dietitian nutritionists when indicated.
+
+Movement Systems integration:
+
+No dedicated Exercise Prescription & Nutrition laboratory blocks.
+
+The Movement Systems laboratories on motor learning, practice design, instruction, feedback, and delayed retention testing remain intact.
+
+Students use the principles developed in both courses to differentiate the stimuli necessary to facilitate motor learning from those necessary to facilitate physiological adaptation, while recognizing that these processes interact.
+
+Module outcome:
+
+Students can develop, justify, implement, and modify individualized exercise and nutrition recommendations based on physiological mechanisms, desired adaptations, and individual circumstances.
+
+
+MODULE 7. OPTIMIZATION, PREVENTION, AND LIFELONG HEALTH
+
+Weeks 14–15
+
+Primary question: How can physiological and functional capabilities be optimized and maintained across changing demands, health conditions, and life circumstances?
+
+Week 14 — Exercise and nutrition across populations
+
+- Exercise prescription for individuals with stable chronic health conditions.
+- Cardiovascular, pulmonary, metabolic, neurological, musculoskeletal, and other chronic conditions.
+- Influence of pathology and medications on exercise response and adaptation.
+- Exercise and nutrition considerations for older adults, youth, and pregnant and postpartum individuals.
+- Physiological reserve, risk, and individual exercise tolerance.
+- Primary and secondary prevention.
+- Body composition, cardiometabolic health, and dietary patterns.
+- Exercise modification, monitoring, and progression.
+- Sustainability of exercise and nutrition programs.
+
+Week 15 — Integrated exercise prescription, behavior, and lifelong health
+
+- Health promotion and maintenance of functional capabilities.
+- Exercise and physical activity adherence.
+- Motivation, autonomy, self-efficacy, and behavior change.
+- Individualized education and communication.
+- Environmental and social influences on health behaviors.
+- Long-term exercise progression and maintenance.
+- Evaluation of physiological, functional, and health outcomes.
+- Integration of movement, exercise, nutrition, recovery, and participation.
+- Comprehensive case-based exercise prescription and nutrition recommendations.
+- Synthesis of physiological mechanisms, clinical reasoning, and individualized intervention.
+
+Movement Systems integration:
+
+The Week 14 laboratory on movement optimization, efficiency, risk, and participation incorporates a discrete 120-minute Exercise Prescription & Nutrition experience.
+
+Students develop and implement selected components of individualized exercise programs and examine trade-offs among physiological demand, movement performance, safety, recovery, and long-term sustainability.
+
+The Week 15 Movement Systems laboratory remains dedicated to integrated movement examination and intervention.
+
+Module outcome:
+
+Students can develop and evaluate individualized exercise and nutrition programs that facilitate durable physiological and functional capabilities, health, disease prevention, and meaningful participation across the lifespan.
+
+
+INTEGRATED LABORATORY EXPERIENCES
+
+Exercise Prescription & Nutrition experiences are incorporated into five selected Movement Systems laboratories. Movement Systems remains the predominant laboratory course across the semester.
+
+Week 2 — Physiological responses to walking
+
+Exercise Prescription & Nutrition: 30 minutes
+Movement Systems: 150 minutes
+
+Purpose:
+Establish walking as a common functional exemplar for both courses.
+
+Activities:
+- Measure resting and exercise heart rate.
+- Examine perceived exertion at different walking speeds.
+- Observe physiological recovery following walking.
+- Relate physiological responses to gait speed and movement measurements.
+- Distinguish absolute workload from relative exercise intensity.
+
+The primary focus of the laboratory remains gait examination, biomechanics, coordination, and adaptability.
+
+
+Week 4 — Muscular performance, flexibility, and resistance exercise
+
+Exercise Prescription & Nutrition: 120 minutes
+Movement Systems: 60 minutes
+
+Purpose:
+Examine muscular resources that contribute to mobility, stability, and controlled mobility.
+
+Activities:
+- Examine muscular strength using appropriate measurement procedures.
+- Compare active mobility and passive flexibility.
+- Examine relationships among joint position, external resistance, and force production.
+- Estimate appropriate resistance exercise intensity using safe submaximal procedures.
+- Manipulate resistance, repetitions, movement velocity, and rest intervals.
+- Develop an introductory resistance exercise prescription.
+- Relate isolated muscular performance measures to functional movement capabilities.
+
+
+Week 7 — Cardiorespiratory responses and exercise tolerance
+
+Exercise Prescription & Nutrition: 150 minutes
+Movement Systems: 30 minutes
+
+Purpose:
+Examine the relationships among physiological demand, available resources, fatigue, and functional performance.
+
+Activities:
+- Examine physiological responses to graded exercise workloads.
+- Monitor heart rate, blood pressure, perceived exertion, and symptoms.
+- Compare responses to continuous and intermittent exercise.
+- Determine relative exercise intensity.
+- Examine physiological recovery.
+- Examine changes in movement performance during sustained or repeated activity.
+- Develop an introductory cardiorespiratory exercise prescription.
+- Apply Attain–Sustain–Maintain to physiological and functional performance.
+
+
+Week 11 — Exercise testing and individualized physiological inference
+
+Exercise Prescription & Nutrition: 150 minutes
+Movement Systems: 30 minutes
+
+Purpose:
+Use physiological examination findings to develop individualized explanations and exercise prescriptions.
+
+Activities:
+- Select and administer appropriate submaximal exercise tests.
+- Assess functional exercise capacity.
+- Examine selected body composition measurement methods, depending on equipment availability.
+- Interpret physiological and performance data.
+- Examine measurement assumptions and sources of error.
+- Develop competing explanations for exercise limitations.
+- Identify additional measurements necessary to evaluate those explanations.
+- Establish individualized exercise intensity, duration, and progression parameters.
+
+
+Week 14 — Integrated exercise prescription and functional optimization
+
+Exercise Prescription & Nutrition: 120 minutes
+Movement Systems: 60 minutes
+
+Purpose:
+Integrate exercise prescription, movement requirements, adaptation, recovery, and individual goals.
+
+Activities:
+- Develop individualized exercise prescriptions from clinical cases.
+- Implement selected cardiorespiratory and resistance exercise components.
+- Modify exercise selection, intensity, volume, and recovery intervals.
+- Examine physiological and movement responses to prescription modifications.
+- Identify nutritional and recovery considerations.
+- Adapt prescriptions for selected stable chronic conditions and special populations.
+- Develop progression and maintenance strategies.
+- Justify the prescription using Physical Stress Theory, signal transduction, Attain–Sustain–Maintain, and individual examination findings.
+
+
+LABORATORY TIME ALLOCATION
+
+Total semester laboratory time:
+14 laboratories × 180 minutes = 2,520 minutes (42 hours).
+
+Exercise Prescription & Nutrition:
+Week 2: 30 minutes.
+Week 4: 120 minutes.
+Week 7: 150 minutes.
+Week 11: 150 minutes.
+Week 14: 120 minutes.
+
+Total Exercise Prescription & Nutrition laboratory time:
+570 minutes (9.5 hours), or 22.6%.
+
+Total Movement Systems laboratory time:
+1,950 minutes (32.5 hours), or 77.4%.
+
+The remaining nine laboratories are dedicated entirely to Movement Systems.
+
+
+INSTRUCTIONAL RESOURCES
+
+Physiolog — Clinical Physiology textbook:
+
+Previously completed chapters are used as reference material rather than reassigned as comprehensive new readings.
+
+New chapters:
+- Digestion, Absorption, and Metabolism (DAM).
+- Biological Adaptation: Physical Stress, Signal Transduction, and Remodeling.
+
+Foundational adaptation readings:
+- Mueller and Maluf (2002). Tissue Adaptation to Physical Stress: A Proposed Physical Stress Theory to Guide Physical Therapist Practice, Education, and Research.
+- Egan and Zierath (2013). Exercise Metabolism and the Molecular Regulation of Skeletal Muscle Adaptation.
+- Egan and Sharples (2023). Molecular Responses to Acute Exercise and Their Relevance for Adaptations in Skeletal Muscle to Exercise Training.
+- Faculty working paper on recursive movement capabilities and Attain–Sustain–Maintain.
+
+Exercise examination and prescription:
+- Current ACSM Guidelines for Exercise Testing and Prescription.
+- Selected readings on resistance exercise, cardiorespiratory exercise, training progression, and exercise prescription for special populations and chronic conditions.
+
+Nutrition:
+- Selected evidence-based readings on dietary patterns, nutrient requirements, exercise nutrition, dietary supplements, energy availability, and nutritional support of adaptation.
+
+Clinical reasoning and behavior:
+- Selected readings on causal reasoning, individualized clinical inference, health behavior, motivation, education, and exercise adherence.
+
+Specific chapter and article assignments will be established during development of the granular weekly course schedule.
+
+
+INTEGRATION WITH MOVEMENT SYSTEMS
+
+Movement Systems emphasizes how physiological and mechanical resources are organized into purposeful, adaptable movement.
+
+Exercise Prescription & Nutrition emphasizes how physiological resources and functional capabilities are developed, supported, preserved, and adapted through the manipulation of exercise stimuli, nutrition, and recovery.
+
+Across the two courses, students examine the recursive relationships among:
+
+- Available physiological and mechanical resources.
+- Individual, task, and environmental constraints.
+- Mobility, stability, controlled mobility, dynamic stability, and skill.
+- Organization of purposeful movement.
+- Physiological and mechanical demands arising from movement.
+- Cellular signaling and biological adaptation.
+- Changes in physiological resources and functional capabilities.
+- Attainment, sustainability, and maintenance of function.
+
+The combined instructional experiences support a unified understanding of physical therapist practice directed toward functional capability, adaptability, health, and participation.
