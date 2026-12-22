@@ -1,7 +1,6 @@
 # Movement Systems — Spring 2027
-## Laboratory experiences
 
-## Laboratory structure
+## Laboratory experiences
 
 ### Grouping and timing
 
