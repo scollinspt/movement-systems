@@ -290,9 +290,10 @@ executing successfully.
 ### 9. Education, collaboration, and sustainability
 
 - [ ] Genericize, compile, document, and version the reusable `syllabus-template` package.
-- [ ] Copy a released template snapshot into separate private Spring 2027 PTH6132 and
-  Exercise Prescription & Nutrition development directories when syllabus work begins.
-- [ ] Continue operational PTH6132 development in the private course workspace.
+- [x] Establish self-contained Spring 2027 PTH6132 and Exercise Prescription & Nutrition
+  syllabus copies in the GitHub repository.
+- [ ] Continue project-authored PTH6132 development in GitHub and operational delivery
+  in Canvas.
 - [ ] Promote durable public educational resources through the publication gate.
 - [ ] Evaluate learning and usability without publishing identifiable data.
 - [ ] Establish the weekly HMS Lab Seminar and pathways for student participation;
@@ -316,9 +317,10 @@ one course offering.
 ## Workspace Responsibilities
 
 - `movement-systems`: public movement theory, HMS Lab research records, methods,
-  capabilities, approved results, educational translations, and the public website.
-- private PTH6132 workspace and Canvas: operational course development, semester
-  delivery, assessments, restricted resources, and instructor-specific artifacts.
+  capabilities, approved results, educational translations, current project-authored
+  course development, and the public website.
+- Canvas: operational semester delivery, assessments, submissions, grades, and restricted
+  course interactions.
 - `physiolog`: authoritative physiological explanations and physiological teaching
   simulations.
 - `movement-models-`: movement ontology, model provenance, engine mappings,
@@ -366,5 +368,5 @@ deployment require separate review and explicit approval.
 Website implementation remains intentionally deferred until representative theory,
 question, method, capability, and project records can exercise the content model. The
 [Spring 2027 semester map](content/curriculum/spring-2027-semester-map.md) remains a
-useful historical planning record, while current operational revisions belong in the
-private course workspace.
+useful historical planning record, while current project-authored revisions belong in
+the tracked course materials and repository planning documents.

@@ -16,9 +16,10 @@ metadata and collection membership. The website reads public metadata during sta
 builds. Zotero PDFs remain in Zotero storage and are not copied into the website or this
 repository.
 
-Operational PTH6132 development belongs primarily in institution-managed private course
-storage and Canvas. Public concepts and resources move into this repository only through
-deliberate promotion and review.
+Project-authored PTH6132 development belongs in this GitHub repository. Canvas remains
+the operational delivery system for restricted interactions, assessments, submissions,
+and grades. Frozen legacy course archives may remain outside the repository, but they
+are not part of the active workspace or a synchronization path.
 
 ### syllabus-template
 
@@ -26,10 +27,10 @@ Owns the reusable LaTeX syllabus class, neutral template source, required licens
 attribution, generic assets, compile instructions, and release identifiers. The current
 baseline derives from the PTH6111 syllabus and is not yet a generic release.
 
-Course repositories or private course workspaces consume copied, self-contained release
-snapshots. They do not use symlinks, personal absolute paths, or build-time dependencies
-on the template workspace. Each course copy records its template release and checksums,
-then evolves independently unless an upstream change is deliberately adopted.
+Course repositories consume copied, self-contained release snapshots. They do not use
+symlinks, personal absolute paths, or build-time dependencies on the template workspace.
+The current course copies record their template source and checksums, then evolve
+independently unless an upstream change is deliberately adopted.
 
 ### physiolog
 
@@ -141,7 +142,7 @@ When work also contributes to the Clinical Inquiry Ecosystem:
 - Git submodules between project repositories
 - Runtime dependence on sibling workspace folders
 - Automatic publication when another repository changes
-- Automatic synchronization from private course or research storage
+- Automatic synchronization from legacy private course or research archives
 - Public website access to Zotero PDFs or extracted full text
 - Live syllabus dependencies on the `syllabus-template` workspace
 - Duplication of Physiolog chapters or adjunct-owned presentations

@@ -35,17 +35,19 @@ answer keys requiring controlled access, licensed readings, proprietary resource
 third-party artifacts without redistribution permission. Restricted material must not be
 published and may require storage outside Git entirely.
 
-## External Private Archive
+## Legacy External Archive
 
 Restricted teaching and research sources are maintained in institution-managed private
-storage, separate from the Git repository. Repository documentation may record a
+storage, separate from the Git repository. These are frozen legacy sources rather than
+an active course-development workspace. Repository documentation may record a
 collection's course or project, contributor, date, provenance, permission status,
 inventory, and checksums, but must not include personal filesystem paths or private
 content.
 
-Copy new collections into the archive and verify their checksums before removing a local
-source copy. Cloud synchronization must also be confirmed before that removal. Do not
-connect the public repository to the private archive with symlinks or runtime dependencies.
+Current project-authored course materials belong in GitHub. Do not connect the public
+repository to legacy archives with symlinks, workspace entries, or runtime dependencies.
+Any future restricted operational material must be handled through its controlled system
+instead of being introduced into the active repository workspace.
 
 ### Generated
 
@@ -63,9 +65,10 @@ excluded from version control unless a release process explicitly requires them.
   contributions from multiple instructors.
 - Public integration does not require common ownership of all course materials.
 
-Operational course development belongs primarily in the private PTH6132 workspace and
-Canvas. Public educational resources enter this repository only through deliberate
-promotion and review; no course directory is synchronized automatically with Git.
+Project-authored course development belongs in this GitHub repository and Canvas remains
+the controlled operational delivery system. Restricted student information, assessments,
+grades, and third-party materials remain outside Git. There is no automatic
+synchronization between Canvas or legacy archives and the repository.
 
 ## Canvas Boundary
 

@@ -63,21 +63,19 @@ See [clinical inquiry integration](docs/clinical-inquiry-integration.md) and
 
 PTH 6132 Movement Systems and its shared work with Exercise Prescription & Nutrition are
 important applications of this scholarship, but they do not define the repository's
-entire public identity. Course development occurs primarily in the institution-managed
-private PTH6132 workspace and in Canvas. Those systems own semester schedules,
-assessments, submissions, grades, restricted readings, correspondence, and
-instructor-specific materials.
+entire public identity. Project-authored course development and semester planning are
+maintained in GitHub. Canvas remains responsible for operational delivery, including
+submissions, grades, and restricted course interactions.
 
-The separate `syllabus-template` workspace will provide the reusable LaTeX baseline for
-future syllabi. After it is genericized and released, each Spring 2027 course will use an
-independent, self-contained copy in the private PTH6132 workspace rather than a live
-template dependency.
+The tracked `PTH6132_Syllabus` and `PTH6131_Syllabus` directories are self-contained
+course copies of the reusable LaTeX baseline. They do not depend on a live
+`syllabus-template` workspace.
 
 This public repository receives only deliberately promoted work that is suitable for a
 broader audience: project-authored theoretical syntheses, public methods, reviewed
 research materials, durable learning resources, and permission-cleared educational
-artifacts. There is no automatic synchronization between the private course workspace
-and this repository.
+artifacts. Legacy OneDrive course archives are frozen separately and are not part of
+this workspace or an active synchronization path.
 
 The relationship is bidirectional. Research and theory can inform teaching, while course
 cases and laboratory observations can generate research questions. A pedagogical
@@ -217,5 +215,6 @@ use the read-only commands documented in
 inspect locally synchronized PDFs without committing them.
 
 Course architecture and the Spring 2027 semester map remain useful project records, but
-future operational PTH6132 development belongs primarily in the private course workspace.
-See the [roadmap](ROADMAP.md) for the current implementation sequence.
+current project-authored PTH6132 development belongs in this GitHub repository. Canvas
+remains the controlled operational system for delivery, submissions, and grades. See the
+[roadmap](ROADMAP.md) for the current implementation sequence.

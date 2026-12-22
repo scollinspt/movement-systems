@@ -5,6 +5,6 @@ This directory is the retained PTH6111 source snapshot that seeded the separate
 byte-identical to that workspace baseline when the relationship was documented on
 2026-09-25.
 
-Do not develop new syllabi from this public snapshot. Genericization and releases belong
-in `syllabus-template`; operational course development uses copied, versioned releases in
-the private course workspace. Preserve the included license and attribution.
+Do not develop new syllabi from this public snapshot. The active course copies are the
+self-contained `PTH6132_Syllabus` and `PTH6131_Syllabus` directories at the repository
+root. Preserve the included license and attribution.

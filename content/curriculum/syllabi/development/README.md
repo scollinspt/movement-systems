@@ -14,17 +14,17 @@ authoritative operational course workspace.
 - The same shared-lab schedule must appear in both syllabi.
 
 Operational syllabi, schedules, assessments, and course-specific assets belong in the
-private PTH6132 workspace and Canvas. Adjunct-owned EP&N PowerPoints remain outside this
-repository unless explicit permission supports a public derivative. Presence in the
-private workspace does not authorize promotion into Git. See
+tracked course directories and Canvas as appropriate. Adjunct-owned EP&N PowerPoints
+remain outside this repository unless explicit permission supports a public derivative.
+Presence in Canvas or a legacy archive does not authorize promotion into Git. See
 [../../../../docs/publication-policy.md](../../../../docs/publication-policy.md).
 
 The retained PTH6111 example is a historical snapshot. Its `template.tex` and
 `inzane_syllabus.cls` match the baseline now held in the separate `syllabus-template`
 workspace, which is the intended authority for future genericization and release.
 
-After a generic release exists, copy a complete, versioned snapshot into each private
-Spring 2027 course directory and record its provenance in `TEMPLATE_SOURCE.md`. Do not
-use symlinks or build-time references to the template workspace. There is no separate
-shared-laboratory syllabus; that course-design decision remains documented in
+The current Spring 2027 course directories contain complete, versioned snapshots with
+provenance recorded in `TEMPLATE_SOURCE.md`. Do not use symlinks or build-time references
+to the template workspace. There is no separate shared-laboratory syllabus; that
+course-design decision remains documented in
 [../../../../docs/curriculum-architecture.md](../../../../docs/curriculum-architecture.md).

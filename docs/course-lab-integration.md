@@ -8,9 +8,10 @@ Lab, the Pro Bono Clinic, and the broader movement-system research program
 **Not yet approved:** Any patient-facing HMS Lab service, required student laboratory
 participation, or use of clinical or educational activity as research
 
-Operational course documents remain in the private PTH6132 workspace and Canvas. Raw
-questionnaire responses, identifiable student or patient information, clinical records,
-and governed research materials do not belong in this repository.
+Project-authored course documents belong in this GitHub repository. Canvas owns
+operational delivery. Raw questionnaire responses, identifiable student or patient
+information, clinical records, and governed research materials do not belong in this
+repository.
 
 ## Purpose
 

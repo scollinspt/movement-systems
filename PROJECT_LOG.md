@@ -352,9 +352,9 @@ record containing the source release, date, and checksums.
 
 ### Planned Use
 
-After the generic template is prepared and validated, independent snapshots will support
-the Spring 2027 PTH6132 Movement Systems and Exercise Prescription & Nutrition syllabi in
-the private PTH6132 course workspace. Those syllabi are not being developed yet.
+Independent self-contained snapshots now support the Spring 2027 PTH6132 Movement Systems
+and Exercise Prescription & Nutrition syllabi in this GitHub repository. They do not use
+live workspace dependencies.
 
 ## 2026-09-25: Public Research Architecture And HMS Lab Role
 
@@ -366,10 +366,10 @@ translations, and `movementsystems.org`. The Human Movement Systems Laboratory i
 empirical research program within this work, not a separate intellectual identity or an
 equipment-centered service.
 
-Operational PTH6132 course development now belongs primarily in the institution-managed
-private course workspace and Canvas. Public work moves from private course or research
-environments into Git only through deliberate authorship, permission, privacy,
-governance, and publication review. There is no automatic synchronization.
+Project-authored PTH6132 course development belongs in GitHub. Canvas remains the
+controlled system for restricted course operations. Public work enters the repository
+through deliberate authorship, permission, privacy, governance, and publication review.
+Legacy private archives are not synchronized with the active workspace.
 
 The public content model distinguishes theory, research questions, methods,
 capabilities, projects, results, models, and educational resources. Records use explicit

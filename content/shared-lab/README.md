@@ -3,11 +3,11 @@
 This directory contains public, durable educational resources derived from the Movement
 and Exercise Laboratory shared by Movement Systems and Exercise Prescription &
 Nutrition. Operational laboratory schedules, instructor materials, assessments, and
-student records belong in the private PTH6132 workspace or Canvas.
+student records belong in Canvas or another approved restricted system.
 
 There are only two syllabi. The lab and its schedule are included in the Movement
 Systems syllabus and referenced with the same schedule in the EP&N syllabus. Those
-operational documents remain private. Permission-cleared activities, procedures, and
+operational details remain controlled in Canvas. Permission-cleared activities, procedures, and
 student-facing resources may be promoted here when they have durable public value.
 
 The laboratory is the principal applied bridge between Systems Theory, Knowledge
